@@ -6,11 +6,11 @@
 ## Repository Index
 | Deliverable | Description |
 | :--- | :--- |
-| **Assessment Report** | Written findings covering Parts 1, 2, 4, 6, and 7 with inline defect and execution screenshots (`report/report.pdf`) |
+| **Assessment Report** | Written findings covering Parts 1, 2, 4, 6, and 7 with inline defect and execution screenshots (`QA_Assesment_Report.pdf`) |
 | **Test Cases** | 35 structured test cases across UI, UX, Functional, Negative/Edge, Integration, and Non-Functional layers (`test-cases/test-cases.xlsx`) |
 | **API Collection** | Chained Postman API lifecycle and negative tests with sanitized environment configuration (`api/collection.json`, `api/environment.json`) |
 | **SQL Verification** | SQL data integrity, double-booking, date validation, and ledger audit queries (`sql/queries.sql`) |
-| **Evidence** | Supporting screenshots in `evidence/` (additional visual evidence and query outputs are embedded inline in `report/report.pdf`) |
+| **Evidence** | Supporting screenshots in `evidence/` (additional visual evidence and query outputs are embedded inline in `QA_Assesment_Report.pdf`) |
 | **Automation (Bonus)** | Playwright end-to-end UI and API automation suite with setup instructions (`automation/`) |
 | **Walkthrough Video** | [Watch Walkthrough Video](https://drive.google.com/drive/folders/1SbT9TwPGe36DrgGrhYD4fFE0LYD765-t?usp=sharing) — Live chained API execution and bug reproduction walkthrough (≤ 3 minutes) |
 
