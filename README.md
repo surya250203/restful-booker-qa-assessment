@@ -7,12 +7,12 @@
 ## Repository Index
 | Deliverable | Path / Link | Description |
 | :--- | :--- | :--- |
-| **Assessment Report** | [`report/report.pdf`](./report/report.pdf) | Written findings covering Parts 1, 2, 4, 6, and 7 (with inline defect and execution screenshots) |
-| **Test Cases** | [`test-cases/test-cases.xlsx`](./test-cases/test-cases.xlsx) | 35 structured test cases across UI, UX, Functional, Negative/Edge, Integration, and Non-Functional layers (Part 3) |
-| **API Collection** | [`api/collection.json`](./api/collection.json) | Chained Postman API lifecycle and negative tests with sanitized [`api/environment.json`](./api/environment.json) (Part 4) |
-| **SQL Verification** | [`sql/queries.sql`](./sql/queries.sql) | SQL data integrity, double-booking, date validation, and ledger audit queries (Part 5) |
-| **Evidence** | [`evidence/`](./evidence/) | Supporting screenshots (additional visual evidence and query outputs are embedded inline in `report/report.pdf`) |
-| **Automation (Bonus)** | [`automation/`](./automation/) | Playwright end-to-end UI and API automation suite with dedicated [`automation/README.md`](./automation/README.md) |
+| **Assessment Report** | Written findings covering Parts 1, 2, 4, 6, and 7 (with inline defect and execution screenshots) |
+| **Test Cases** | 35 structured test cases across UI, UX, Functional, Negative/Edge, Integration, and Non-Functional layers (Part 3) |
+| **API Collection** | Chained Postman API lifecycle and negative tests with sanitized [`api/environment.json`](./api/environment.json) (Part 4) |
+| **SQL Verification** | SQL data integrity, double-booking, date validation, and ledger audit queries (Part 5) |
+| **Evidence**  | Supporting screenshots (additional visual evidence and query outputs are embedded inline in `report/report.pdf`) |
+| **Automation (Bonus)** | Playwright end-to-end UI and API automation suite with dedicated [`automation/README.md`](./automation/README.md) |
 | **Walkthrough Video** | [Google Drive Video](https://drive.google.com/drive/folders/1SbT9TwPGe36DrgGrhYD4fFE0LYD765-t?usp=sharing) | Live chained API execution and bug reproduction walkthrough (≤ 3 minutes) |
 
 ## Scope & Test Environment
